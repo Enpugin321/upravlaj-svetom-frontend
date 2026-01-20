@@ -1,0 +1,135 @@
+.window {
+  /* Height depends on width via aspect-ratio (lock per breakpoint) */
+  aspect-ratio: 1320 / 740;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Large desktop narrowing */
+@media (max-width: 1439.98px) {
+  .window {
+    aspect-ratio: 1300 / 740;
+  }
+}
+
+@media (max-width: 1365.98px) {
+  .window {
+    aspect-ratio: 1280 / 740;
+  }
+}
+
+@media (max-width: 1279.98px) {
+  .window {
+    aspect-ratio: 1200 / 740;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .window {
+    aspect-ratio: 1120 / 700;
+  }
+}
+
+@media (max-width: 1099.98px) {
+  .window {
+    aspect-ratio: 1050 / 700;
+  }
+}
+
+/* Tablet and below: progressively taller */
+@media (max-width: 1023.98px) {
+  .window {
+    aspect-ratio: 1000 / 690;
+  }
+}
+
+@media (max-width: 959.98px) {
+  .window {
+    aspect-ratio: 920 / 650;
+  }
+}
+
+@media (max-width: 899.98px) {
+  .window {
+    aspect-ratio: 880 / 650;
+  }
+}
+
+@media (max-width: 819.98px) {
+  .window {
+    aspect-ratio: 800 / 650;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+  .window {
+    aspect-ratio: 700 / 660;
+  }
+}
+
+@media (max-width: 699.98px) {
+  .window {
+    aspect-ratio: 640 / 640;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .window {
+    aspect-ratio: 600 / 560;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .window {
+    aspect-ratio: 560 / 540;
+  }
+}
+
+@media (max-width: 559.98px) {
+  .window {
+    aspect-ratio: 520 / 540;
+  }
+}
+
+@media (max-width: 519.98px) {
+  .window {
+    aspect-ratio: 480 / 510;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .window {
+    aspect-ratio: 440 / 510;
+  }
+}
+
+@media (max-width: 419.98px) {
+  .window {
+    aspect-ratio: 414 / 520;
+  }
+}
+
+@media (max-width: 389.98px) {
+  .window {
+    aspect-ratio: 390 / 520;
+  }
+}
+
+@media (max-width: 359.98px) {
+  .window {
+    aspect-ratio: 360 / 520;
+  }
+}
+
+@media (max-width: 319.98px) {
+  .window {
+    aspect-ratio: 320 / 490;
+  }
+}
+
+.content {
+  /* No internal scrolling; content should fit within the computed height */
+  min-height: 0;
+  overflow: visible;
+}

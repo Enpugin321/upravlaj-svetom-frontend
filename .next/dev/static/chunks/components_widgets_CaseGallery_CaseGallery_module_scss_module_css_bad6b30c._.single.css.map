@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/widgets/CaseGallery/CaseGallery.module.scss"],"sourcesContent":[".root {\n  display: flex;\n  flex-direction: column;\n}\n\n.main {\n  // keeps the main viewer on top\n}\n\n.thumbs {\n  margin-top: 8px;\n\n  :global(.swiper-slide) {\n    cursor: pointer;\n    opacity: 0.7;\n    transition: opacity 0.2s ease, transform 0.2s ease;\n  }\n\n  :global(.swiper-slide-thumb-active) {\n    opacity: 1;\n  }\n}\n\n.thumbItem {\n  border: 1px solid rgba(0, 0, 0, 0.08);\n  background: rgba(0, 0, 0, 0.01);\n}\n"],"names":[],"mappings":"AAAA;;;;;AASA;;;;AAGE;;;;;;AAMA;;;;AAKF"}}]
+}

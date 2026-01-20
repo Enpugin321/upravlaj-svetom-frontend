@@ -1,0 +1,64 @@
+.section {
+  position: relative;
+}
+
+.grid {
+  display: grid;
+}
+
+.item {
+  grid-column: span 1;
+
+  @media (min-width: 768px) {
+    grid-column: span 3;
+  }
+
+  @media (min-width: 1024px) {
+    grid-column: span 4;
+  }
+}
+
+.tile {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 30px 30px 10px 30px;
+  color: #3a3931;
+  text-decoration: none;
+
+  @media (max-width: 1025px) {
+    padding: 10px 10px 5px 10px;
+  }
+}
+
+.ctaTitle {
+  line-height: 1.25;
+  font-weight: 400;
+}
+
+.ctaLinkRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.arrow {
+  display: inline-block;
+  width: 120px;
+  height: 16px;
+  color: #3a3931;
+}

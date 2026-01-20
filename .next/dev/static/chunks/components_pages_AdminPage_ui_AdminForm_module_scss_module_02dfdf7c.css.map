@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/pages/AdminPage/ui/AdminForm.module.scss"],"sourcesContent":[".form {\n  display: flex;\n  flex-direction: column;\n  gap: 24px;\n}\n\n.section {\n  display: flex;\n  flex-direction: column;\n  gap: 12px;\n}\n\n.sectionTitle {\n  font-weight: 600;\n  font-size: 16px;\n  line-height: 1.4;\n}\n\n.imageRow {\n  display: grid;\n  grid-template-columns: 24px 1fr 1fr auto;\n  gap: 8px;\n  align-items: center;\n}\n\n.tagGroup {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n\n.tagsGrid {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 8px 16px;\n}\n\n.existingGrid {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 12px;\n}\n\n.existingCard {\n  display: flex;\n  gap: 10px;\n  align-items: center;\n  border: 1px solid hsl(var(--border));\n  border-radius: 8px;\n  padding: 8px;\n}\n\n\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;;;AAMA;;;;;;AAMA;;;;;;;AAOA;;;;;;AAMA;;;;;;AAMA;;;;;;AAMA","debugId":null}}]
+}

@@ -1,0 +1,24 @@
+/* [project]/components/features/admin/existing-images-picker/ui/ExistingImagesPicker.module.scss.module.css [app-client] (css) */
+.ExistingImagesPicker-module-scss-module__v17Khq__existingGrid {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: .5rem;
+  display: grid;
+}
+
+@media (min-width: 768px) {
+  .ExistingImagesPicker-module-scss-module__v17Khq__existingGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ExistingImagesPicker-module-scss-module__v17Khq__existingCard {
+  border: 1px solid hsl(var(--border));
+  border-radius: .5rem;
+  grid-template-columns: auto auto 4rem 1fr;
+  align-items: center;
+  gap: .5rem;
+  padding: .5rem;
+  display: grid;
+}
+
+/*# sourceMappingURL=71b46_existing-images-picker_ui_ExistingImagesPicker_module_scss_module_css_bad6b30c._.single.css.map*/

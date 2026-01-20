@@ -1,0 +1,32 @@
+/* [project]/components/entities/CatalogItem/ui/CatalogItem.module.css [app-client] (css) */
+.CatalogItem-module__34BkvW__root {
+  padding: 10px;
+}
+
+@media (min-width: 1024px) {
+  .CatalogItem-module__34BkvW__root {
+    padding: 20px;
+  }
+}
+
+.CatalogItem-module__34BkvW__tileGrid {
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+}
+
+.CatalogItem-module__34BkvW__media {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.CatalogItem-module__34BkvW__title {
+  align-self: flex-start;
+  min-height: 0;
+}
+
+/*# sourceMappingURL=components_entities_CatalogItem_ui_CatalogItem_module_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/features/admin/new-images-editor/ui/NewImagesEditor.module.scss"],"sourcesContent":[".imageRow {\n  display: grid;\n  grid-template-columns: auto 1fr 1fr auto;\n  gap: 0.5rem;\n  align-items: center;\n}\n"],"names":[],"mappings":"AAAA"}}]
+}

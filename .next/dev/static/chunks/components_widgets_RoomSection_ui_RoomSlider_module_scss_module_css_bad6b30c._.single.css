@@ -1,0 +1,34 @@
+/* [project]/components/widgets/RoomSection/ui/RoomSlider.module.scss.module.css [app-client] (css) */
+.RoomSlider-module-scss-module__MPFJbW__root {
+  --vis: 1.2;
+}
+
+@media (min-width: 640px) {
+  .RoomSlider-module-scss-module__MPFJbW__root {
+    --vis: 1.4;
+  }
+}
+
+@media (min-width: 1024px) {
+  .RoomSlider-module-scss-module__MPFJbW__root {
+    --vis: 1.6;
+  }
+}
+
+@media (min-width: 1280px) {
+  .RoomSlider-module-scss-module__MPFJbW__root {
+    --vis: 1.8;
+  }
+}
+
+.RoomSlider-module-scss-module__MPFJbW__wrapper {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+}
+
+.RoomSlider-module-scss-module__MPFJbW__slide {
+  width: clamp(0px, 100% / var(--vis), 600px);
+}
+
+/*# sourceMappingURL=components_widgets_RoomSection_ui_RoomSlider_module_scss_module_css_bad6b30c._.single.css.map*/

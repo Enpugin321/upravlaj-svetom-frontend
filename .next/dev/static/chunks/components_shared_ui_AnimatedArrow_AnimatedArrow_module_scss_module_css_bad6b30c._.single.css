@@ -1,0 +1,40 @@
+/* [project]/components/shared/ui/AnimatedArrow/AnimatedArrow.module.scss.module.css [app-client] (css) */
+.AnimatedArrow-module-scss-module__LSnNVW__root {
+  --arrow-duration: .3s;
+  color: currentColor;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.AnimatedArrow-module-scss-module__LSnNVW__vertical {
+  flex-direction: column;
+}
+
+.AnimatedArrow-module-scss-module__LSnNVW__line {
+  will-change: width, height;
+  transition: width var(--arrow-duration) ease, height var(--arrow-duration) ease, background var(--arrow-duration) ease;
+  width: var(--initial, 50px);
+  background: currentColor;
+  height: 1px;
+}
+
+.AnimatedArrow-module-scss-module__LSnNVW__root.AnimatedArrow-module-scss-module__LSnNVW__vertical .AnimatedArrow-module-scss-module__LSnNVW__line {
+  width: 1px;
+  height: var(--initial, 50px);
+}
+
+:is(.AnimatedArrow-module-scss-module__LSnNVW__root:hover .AnimatedArrow-module-scss-module__LSnNVW__line, .group:hover .AnimatedArrow-module-scss-module__LSnNVW__root .AnimatedArrow-module-scss-module__LSnNVW__line) {
+  width: var(--final, 100px);
+}
+
+:is(.AnimatedArrow-module-scss-module__LSnNVW__root.AnimatedArrow-module-scss-module__LSnNVW__vertical:hover .AnimatedArrow-module-scss-module__LSnNVW__line, .group:hover .AnimatedArrow-module-scss-module__LSnNVW__root.AnimatedArrow-module-scss-module__LSnNVW__vertical .AnimatedArrow-module-scss-module__LSnNVW__line) {
+  height: var(--final, 100px);
+}
+
+.AnimatedArrow-module-scss-module__LSnNVW__tip {
+  line-height: 0;
+  display: inline-block;
+}
+
+/*# sourceMappingURL=components_shared_ui_AnimatedArrow_AnimatedArrow_module_scss_module_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,31 @@
+.root {
+  --vis: 1.2; /* 10% per neighbor => 1 + 2*0.1 */
+}
+
+@media (min-width: 640px) {
+  .root {
+    --vis: 1.4; /* 20% per neighbor */
+  }
+}
+
+@media (min-width: 1024px) {
+  .root {
+    --vis: 1.6; /* 30% per neighbor */
+  }
+}
+
+@media (min-width: 1280px) {
+  .root {
+    --vis: 1.8; /* 40% per neighbor */
+  }
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+}
+
+.slide {
+  width: clamp(0px, calc(100% / var(--vis)), 600px);
+}

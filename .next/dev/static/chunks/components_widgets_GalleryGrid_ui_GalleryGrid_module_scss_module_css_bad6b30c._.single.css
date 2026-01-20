@@ -1,0 +1,73 @@
+/* [project]/components/widgets/GalleryGrid/ui/GalleryGrid.module.scss.module.css [app-client] (css) */
+.GalleryGrid-module-scss-module__9_I_OW__section {
+  position: relative;
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__grid {
+  display: grid;
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__item {
+  grid-column: span 1;
+}
+
+@media (min-width: 768px) {
+  .GalleryGrid-module-scss-module__9_I_OW__item {
+    grid-column: span 3;
+  }
+}
+
+@media (min-width: 1024px) {
+  .GalleryGrid-module-scss-module__9_I_OW__item {
+    grid-column: span 4;
+  }
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__tile {
+  background-color: #fff;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__media {
+  aspect-ratio: 1;
+  width: 100%;
+  position: relative;
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__cta {
+  color: #3a3931;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 30px 30px 10px;
+  text-decoration: none;
+  display: flex;
+}
+
+@media (max-width: 1025px) {
+  .GalleryGrid-module-scss-module__9_I_OW__cta {
+    padding: 10px 10px 5px;
+  }
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__ctaTitle {
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__ctaLinkRow {
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+}
+
+.GalleryGrid-module-scss-module__9_I_OW__arrow {
+  color: #3a3931;
+  width: 120px;
+  height: 16px;
+  display: inline-block;
+}
+
+/*# sourceMappingURL=components_widgets_GalleryGrid_ui_GalleryGrid_module_scss_module_css_bad6b30c._.single.css.map*/

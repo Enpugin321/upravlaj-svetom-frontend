@@ -1,0 +1,26 @@
+/* [project]/components/widgets/CaseGallery/CaseGallery.module.scss.module.css [app-client] (css) */
+.CaseGallery-module-scss-module__t_ABOW__root {
+  flex-direction: column;
+  display: flex;
+}
+
+.CaseGallery-module-scss-module__t_ABOW__thumbs {
+  margin-top: 8px;
+}
+
+.CaseGallery-module-scss-module__t_ABOW__thumbs .swiper-slide {
+  cursor: pointer;
+  opacity: .7;
+  transition: opacity .2s, transform .2s;
+}
+
+.CaseGallery-module-scss-module__t_ABOW__thumbs .swiper-slide-thumb-active {
+  opacity: 1;
+}
+
+.CaseGallery-module-scss-module__t_ABOW__thumbItem {
+  background: #00000003;
+  border: 1px solid #00000014;
+}
+
+/*# sourceMappingURL=components_widgets_CaseGallery_CaseGallery_module_scss_module_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,38 @@
+/* [project]/components/entities/CatalogItem/ui/CatalogItem.module.scss.module.css [app-client] (css) */
+.CatalogItem-module-scss-module__hkLwPG__root {
+  padding: 10px;
+}
+
+@media (min-width: 1024px) {
+  .CatalogItem-module-scss-module__hkLwPG__root {
+    padding: 20px;
+  }
+}
+
+.CatalogItem-module-scss-module__hkLwPG__tileGrid {
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+}
+
+.CatalogItem-module-scss-module__hkLwPG__media {
+  flex: auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.CatalogItem-module-scss-module__hkLwPG__title {
+  align-self: flex-start;
+}
+
+@supports ((-webkit-hyphens: none)) {
+  .CatalogItem-module-scss-module__hkLwPG__tileGrid, .CatalogItem-module-scss-module__hkLwPG__media, .CatalogItem-module-scss-module__hkLwPG__title {
+    min-height: 0;
+  }
+}
+
+/*# sourceMappingURL=components_entities_CatalogItem_ui_CatalogItem_module_scss_module_css_bad6b30c._.single.css.map*/

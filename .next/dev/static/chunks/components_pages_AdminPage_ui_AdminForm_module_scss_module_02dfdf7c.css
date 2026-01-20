@@ -1,0 +1,54 @@
+/* [project]/components/pages/AdminPage/ui/AdminForm.module.scss.module.css [app-client] (css) */
+.AdminForm-module-scss-module__MbtfBG__form {
+  flex-direction: column;
+  gap: 24px;
+  display: flex;
+}
+
+.AdminForm-module-scss-module__MbtfBG__section {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+
+.AdminForm-module-scss-module__MbtfBG__sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.AdminForm-module-scss-module__MbtfBG__imageRow {
+  grid-template-columns: 24px 1fr 1fr auto;
+  align-items: center;
+  gap: 8px;
+  display: grid;
+}
+
+.AdminForm-module-scss-module__MbtfBG__tagGroup {
+  flex-direction: column;
+  gap: 8px;
+  display: flex;
+}
+
+.AdminForm-module-scss-module__MbtfBG__tagsGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+  display: grid;
+}
+
+.AdminForm-module-scss-module__MbtfBG__existingGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  display: grid;
+}
+
+.AdminForm-module-scss-module__MbtfBG__existingCard {
+  border: 1px solid hsl(var(--border));
+  border-radius: 8px;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  display: flex;
+}
+
+/*# sourceMappingURL=components_pages_AdminPage_ui_AdminForm_module_scss_module_02dfdf7c.css.map*/

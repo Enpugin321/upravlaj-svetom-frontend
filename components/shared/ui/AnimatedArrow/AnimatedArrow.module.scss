@@ -1,0 +1,50 @@
+/* AnimatedArrow.module.scss */
+
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --arrow-duration: 300ms; /* можно переопределить через style */
+  color: currentColor;
+  /* будет переключаться на вертикальное при добавлении класса .vertical */
+}
+
+.vertical {
+  flex-direction: column;
+}
+
+/* линия-ствол */
+.line {
+  background: currentColor;
+  will-change: width, height;
+  transition: width var(--arrow-duration) ease,
+    height var(--arrow-duration) ease, background var(--arrow-duration) ease;
+  /* по умолчанию горизонтальная линия; значения берутся из CSS-переменных */
+  width: var(--initial, 50px);
+  height: 1px;
+}
+
+/* для вертикального варианта — начальная длина хранится всё в той же переменной,
+     но применяется к высоте */
+.root.vertical .line {
+  width: 1px;
+  height: var(--initial, 50px);
+}
+
+/* при hover на самом компоненте или при hover на родительской .group —
+     используем final значение */
+.root:hover .line,
+:global(.group:hover) .root .line {
+  width: var(--final, 100px);
+}
+
+.root.vertical:hover .line,
+:global(.group:hover) .root.vertical .line {
+  height: var(--final, 100px);
+}
+
+/* немного плавности для самого наконечника (опционально) */
+.tip {
+  display: inline-block;
+  line-height: 0;
+}

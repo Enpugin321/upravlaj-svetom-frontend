@@ -1,0 +1,14 @@
+{
+  "/(categories)/sliding/page": "/sliding",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/api/case/[id]/route": "/api/case/[id]",
+  "/api/case/route": "/api/case",
+  "/api/image/count/route": "/api/image/count",
+  "/api/image/route": "/api/image",
+  "/api/tag/route": "/api/tag",
+  "/case/[id]/page": "/case/[id]",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}

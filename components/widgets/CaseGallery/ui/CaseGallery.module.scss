@@ -1,0 +1,27 @@
+.root {
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  // keeps the main viewer on top
+}
+
+.thumbs {
+  margin-top: 8px;
+
+  :global(.swiper-slide) {
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  :global(.swiper-slide-thumb-active) {
+    opacity: 1;
+  }
+}
+
+.thumbItem {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(0, 0, 0, 0.01);
+}

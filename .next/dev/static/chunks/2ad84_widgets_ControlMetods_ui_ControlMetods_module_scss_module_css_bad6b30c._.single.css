@@ -1,0 +1,71 @@
+/* [project]/components/widgets/ControlMetods/ui/ControlMetods.module.scss.module.css [app-client] (css) */
+.ControlMetods-module-scss-module__4oKnaa__tabList {
+  -webkit-overflow-scrolling: touch;
+  flex-wrap: nowrap;
+  gap: 2rem;
+  width: 100%;
+  padding-bottom: .5rem;
+  overflow: auto hidden;
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabList::-webkit-scrollbar {
+  height: 6px;
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabList::-webkit-scrollbar-track {
+  background: none;
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabList::-webkit-scrollbar-thumb {
+  background-color: #0003;
+  border-radius: 3px;
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabItem {
+  cursor: pointer;
+  white-space: nowrap;
+  flex: none;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  padding: .5rem 1rem;
+  transition: all .5s ease-in-out;
+  display: flex;
+  position: relative;
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabItem h3 {
+  color: #a0a0a0;
+  font-family: Unbounded, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  transition: color .3s, transform .3s;
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabItem:after {
+  content: "";
+  transform-origin: center;
+  background-color: #000;
+  width: 100%;
+  height: 2px;
+  transition: transform .3s;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%)scaleX(0);
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabItem.ControlMetods-module-scss-module__4oKnaa__active {
+  flex-basis: 33.333%;
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabItem.ControlMetods-module-scss-module__4oKnaa__active h3 {
+  color: #000;
+  transform: scale(1.05);
+}
+
+.ControlMetods-module-scss-module__4oKnaa__tabItem.ControlMetods-module-scss-module__4oKnaa__active:after {
+  transform: translateX(-50%)scaleX(1);
+}
+
+/*# sourceMappingURL=2ad84_widgets_ControlMetods_ui_ControlMetods_module_scss_module_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,29 @@
+.root {
+  padding: 10px;
+}
+@media (min-width: 1024px) {
+  .root {
+    padding: 20px;
+  }
+}
+
+/* Flex column: image grows, title stays at bottom-left */
+.tileGrid {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.title {
+  align-self: flex-start;
+  min-height: 0;
+}

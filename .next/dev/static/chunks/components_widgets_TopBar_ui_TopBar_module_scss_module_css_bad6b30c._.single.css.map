@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/widgets/TopBar/ui/TopBar.module.scss"],"sourcesContent":[".topbar {\n  position: fixed;\n  top: 0;\n  z-index: 1000;\n  background: #fff;\n  padding: 0;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\n  transform: translateY(-100%);\n  animation: slideDown 0.6s ease-out forwards;\n}\n\n/* Анимация появления сверху */\n@keyframes slideDown {\n  from {\n    transform: translateY(-100%);\n  }\n  to {\n    transform: translateY(0);\n  }\n}\n\n/* Мобильное меню: анимация выпадения */\n.mobileMenuEnter {\n  animation: menuSlideDown 0.25s ease-out forwards;\n}\n\n@keyframes menuSlideDown {\n  from {\n    opacity: 0;\n    transform: translateY(-8px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;AAYA;;;;;;;;;;AAUA;;;;AAIA"}}]
+}

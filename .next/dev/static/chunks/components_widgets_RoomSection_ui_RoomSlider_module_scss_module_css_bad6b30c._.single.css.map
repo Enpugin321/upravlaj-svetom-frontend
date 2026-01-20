@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/widgets/RoomSection/ui/RoomSlider.module.scss"],"sourcesContent":[".root {\n  --vis: 1.2; /* 10% per neighbor => 1 + 2*0.1 */\n}\n\n@media (min-width: 640px) {\n  .root {\n    --vis: 1.4; /* 20% per neighbor */\n  }\n}\n\n@media (min-width: 1024px) {\n  .root {\n    --vis: 1.6; /* 30% per neighbor */\n  }\n}\n\n@media (min-width: 1280px) {\n  .root {\n    --vis: 1.8; /* 40% per neighbor */\n  }\n}\n\n.wrapper {\n  width: 100%;\n  max-width: 1320px;\n  margin-inline: auto;\n}\n\n.slide {\n  width: clamp(0px, calc(100% / var(--vis)), 600px);\n}\n"],"names":[],"mappings":"AAAA;;;;AAIA;EACE;;;;;AAKF;EACE;;;;;AAKF;EACE;;;;;AAKF;;;;;;AAMA"}}]
+}
