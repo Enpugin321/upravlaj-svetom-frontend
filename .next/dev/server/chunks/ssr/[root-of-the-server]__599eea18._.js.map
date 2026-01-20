@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/enpugin/Projects/curtains/Frontend/app/admin/page.tsx"],"sourcesContent":["import React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\nexport default function Page() {\n  return (\n    <div>\n      <h1 className={cn(\"text-2xl font-bold\")}>Admin</h1>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AACA;;;AAEe,SAAS;IACtB,qBACE,8OAAC;kBACC,cAAA,8OAAC;YAAG,WAAW,IAAA,kHAAE,EAAC;sBAAuB;;;;;;;;;;;AAG/C","debugId":null}}]
-}

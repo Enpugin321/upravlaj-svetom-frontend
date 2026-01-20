@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/enpugin/Projects/curtains/Frontend/app/case/%5Bid%5D/page.tsx"],"sourcesContent":["export default async function CasePage({\n  params,\n}: {\n  params: Promise<{ id: string }>;\n}) {\n  const { id } = await params;\n  return <div>CasePage {id}</div>;\n}\n"],"names":[],"mappings":";;;;;;AAAe,eAAe,SAAS,EACrC,MAAM,EAGP;IACC,MAAM,EAAE,EAAE,EAAE,GAAG,MAAM;IACrB,qBAAO,8OAAC;;YAAI;YAAU;;;;;;;AACxB","debugId":null}}]
-}

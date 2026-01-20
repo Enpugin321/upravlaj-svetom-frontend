@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/widgets/HeroSection/ui/HeroSection.module.scss"],"sourcesContent":[".title {\n  font-family: var(--font-unbounded);\n}\n\n.subtitle {\n  font-family: var(--font-unbounded);\n}\n"],"names":[],"mappings":"AAAA"}}]
-}

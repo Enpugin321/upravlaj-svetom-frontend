@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/enpugin/Projects/curtains/Frontend/app/page.tsx"],"sourcesContent":["import {\n  HeroSection,\n  GalleryGrid,\n  TimeLine,\n  ShowcaseWrapper,\n  WhyChoosingUs,\n  ControlMetods,\n} from \"@/components/widgets\";\n\nexport default function Home() {\n  return (\n    <>\n      <main>\n        <HeroSection />\n        <GalleryGrid />\n        <TimeLine />\n        <ShowcaseWrapper />\n        <WhyChoosingUs />\n        <ControlMetods />\n        <footer className=\"\">abc</footer>\n      </main>\n    </>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AASe,SAAS;IACtB,qBACE;kBACE,cAAA,8OAAC;;8BACC,8OAAC,yKAAW;;;;;8BACZ,8OAAC,yKAAW;;;;;8BACZ,8OAAC,gKAAQ;;;;;8BACT,8OAAC,kLAAe;;;;;8BAChB,8OAAC,+KAAa;;;;;8BACd,8OAAC,+KAAa;;;;;8BACd,8OAAC;oBAAO,WAAU;8BAAG;;;;;;;;;;;;;AAI7B","debugId":null}}]
-}

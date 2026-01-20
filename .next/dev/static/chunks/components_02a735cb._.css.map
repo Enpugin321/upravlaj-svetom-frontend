@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
-    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/features/admin/existing-images-picker/ui/ExistingImagesPicker.module.scss"],"sourcesContent":[".existingGrid {\n  display: grid;\n  grid-template-columns: repeat(1, minmax(0, 1fr));\n  gap: 0.5rem;\n}\n\n@media (min-width: 768px) {\n  .existingGrid {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n  }\n}\n\n.existingCard {\n  display: grid;\n  grid-template-columns: auto auto 4rem 1fr;\n  align-items: center;\n  gap: 0.5rem;\n  padding: 0.5rem;\n  border: 1px solid hsl(var(--border));\n  border-radius: 0.5rem;\n}\n\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;EACE;;;;;AAKF","debugId":null}},
-    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/components/features/admin/new-images-editor/ui/NewImagesEditor.module.scss"],"sourcesContent":[".imageRow {\n  display: grid;\n  grid-template-columns: auto 1fr 1fr auto;\n  gap: 0.5rem;\n  align-items: center;\n}\n\n"],"names":[],"mappings":"AAAA","debugId":null}}]
-}
