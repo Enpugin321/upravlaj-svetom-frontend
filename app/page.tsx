@@ -64,7 +64,7 @@ const quizSteps: QuizStep[] = [
     title: "Какой бюджет?",
     min: 10000,
     max: 200000,
-    step: 5000,
+    step: 1000,
     range: false,
   },
   {

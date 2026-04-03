@@ -18,17 +18,21 @@ export function ContactQuestion({
   }, [name, phone, onChange]);
 
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl">
-      <div className="space-y-1.5">
-        <label className="text-sm text-muted-foreground">Имя</label>
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl">
+      <div className="space-y-2">
+        <label className="block text-sm font-medium text-graphite font-sans tracking-wide">
+          Имя
+        </label>
         <Input
           placeholder="Ваше имя"
           value={name}
           onChange={(e) => setName(e.target.value)}
         />
       </div>
-      <div className="space-y-1.5">
-        <label className="text-sm text-muted-foreground">Телефон</label>
+      <div className="space-y-2">
+        <label className="block text-sm font-medium text-graphite font-sans tracking-wide">
+          Телефон
+        </label>
         <Input
           placeholder="+7 9XX XXX XX XX"
           value={phone}

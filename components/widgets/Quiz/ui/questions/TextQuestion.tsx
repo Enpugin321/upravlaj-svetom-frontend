@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import type { QuestionRendererProps, TextStep } from "../../types";
+import { Textarea } from "@/components/shared/ui";
 
 export function TextQuestion({
   step,
@@ -10,17 +11,22 @@ export function TextQuestion({
 }: QuestionRendererProps<TextStep>) {
   const v = typeof value === "string" ? value : "";
   return (
-    <div className="space-y-2 max-w-2xl">
-      <textarea
+    <div className="space-y-3 max-w-2xl">
+      <Textarea
         placeholder={step.placeholder}
         value={v}
         onChange={(e) => onChange(e.target.value)}
         rows={4}
-        className="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input w-full min-w-0 rounded-md border bg-transparent p-3 text-base shadow-xs transition-[color,box-shadow] outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive"
+        maxLength={typeof step.maxLength === "number" ? step.maxLength : undefined}
+        className="focus-visible:border-bronze focus-visible:ring-bronze/30 min-h-[120px] resize-none"
       />
       {typeof step.maxLength === "number" ? (
-        <div className="text-muted-foreground text-xs">
-          Максимум {step.maxLength} символов
+        <div className="flex justify-end">
+          <span className="text-xs text-muted-foreground tabular-nums">
+            {v.length}
+            <span className="text-[#C4C4C4]"> / </span>
+            {step.maxLength}
+          </span>
         </div>
       ) : null}
     </div>

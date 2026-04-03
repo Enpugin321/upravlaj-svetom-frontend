@@ -1,4 +1,4 @@
-import React from "react";
+import React, { memo } from "react";
 import { cn } from "@/lib/utils";
 import styles from "./ShowcaseItem.module.scss";
 import { AnimatedArrow, Badge } from "@/components/shared/ui";
@@ -17,7 +17,7 @@ type Props = {
 const DEFAULT_IMAGE =
   "https://optim.tildacdn.com/tild6166-3334-4335-a563-333462346663/-/format/webp/2023-12-17_15-48-47.jpg.webp";
 
-export const ShowcaseItem: React.FC<Props> = ({
+const ShowcaseItemBase: React.FC<Props> = ({
   className,
   imageSrc = DEFAULT_IMAGE,
   alt = "Showcase image",
@@ -32,7 +32,7 @@ export const ShowcaseItem: React.FC<Props> = ({
         className={cn(
           "flex items-end relative aspect-square overflow-hidden group rounded-[6px]",
           styles.root,
-          className
+          className,
         )}
       >
         <img
@@ -75,3 +75,5 @@ export const ShowcaseItem: React.FC<Props> = ({
     </Link>
   );
 };
+
+export const ShowcaseItem = memo(ShowcaseItemBase);

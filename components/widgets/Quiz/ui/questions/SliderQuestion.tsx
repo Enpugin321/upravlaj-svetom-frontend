@@ -27,8 +27,8 @@ function toSliderArray(step: SliderStep, value: unknown): number[] {
     typeof value === "number"
       ? value
       : typeof step.defaultValue === "number"
-      ? step.defaultValue
-      : step.min;
+        ? step.defaultValue
+        : step.min;
   return [v];
 }
 
@@ -38,7 +38,7 @@ export function SliderQuestion({
   onChange,
 }: QuestionRendererProps<SliderStep>) {
   const [vals, setVals] = React.useState<number[]>(() =>
-    toSliderArray(step, value)
+    toSliderArray(step, value),
   );
 
   React.useEffect(() => {
@@ -58,23 +58,37 @@ export function SliderQuestion({
   const display = React.useMemo(() => {
     if (typeof step.formatValue === "function") {
       return step.formatValue(
-        step.range ? ([vals[0], vals[1]] as [number, number]) : vals[0]
+        step.range ? ([vals[0], vals[1]] as [number, number]) : vals[0],
       );
     }
     return step.range ? `${vals[0]} - ${vals[1]}` : `${vals[0]}`;
   }, [vals, step]);
 
   return (
-    <div className="space-y-4">
-      <div className="text-sm text-muted-foreground">{display}</div>
-      <Slider
-        min={step.min}
-        max={step.max}
-        defaultValue={vals}
-        value={vals}
-        onValueChange={handleChange}
-        className="max-w-xl"
-      />
+    <div className="space-y-6 max-w-2/3">
+      <div className="flex items-baseline gap-2">
+        <span className="text-3xl font-unbounded font-extralight text-bronze tabular-nums">
+          {display}
+        </span>
+      </div>
+      <div className="space-y-2">
+        <Slider
+          min={step.min}
+          max={step.max}
+          defaultValue={vals}
+          value={vals}
+          onValueChange={handleChange}
+          className="w-full"
+        />
+        <div className="flex justify-between">
+          <span className="text-xs text-muted-foreground tabular-nums">
+            {step.min}
+          </span>
+          <span className="text-xs text-muted-foreground tabular-nums">
+            {step.max}
+          </span>
+        </div>
+      </div>
     </div>
   );
 }

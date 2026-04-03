@@ -35,12 +35,15 @@ export function ChipsQuestion({
             key={opt.id}
             type="button"
             onClick={() => toggle(opt.id)}
-            className="focus:outline-none"
+            className="focus-visible:outline-none"
           >
             <Badge
-              variant={isActive ? "default" : "outline"}
+              variant="outline"
               className={cn(
-                isActive ? "" : "hover:bg-accent hover:text-accent-foreground"
+                "px-4 py-1.5 text-sm font-sans font-medium rounded-[6px] cursor-pointer transition-all duration-200 select-none",
+                isActive
+                  ? "bg-bronze/10 border-bronze/30 text-bronze hover:bg-bronze/15"
+                  : "border-[#C4C4C4] text-graphite/70 hover:border-graphite/40 hover:text-graphite hover:bg-graphite/5"
               )}
             >
               {opt.label}

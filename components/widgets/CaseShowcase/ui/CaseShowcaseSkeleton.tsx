@@ -21,16 +21,10 @@ export const CaseShowcaseSkeleton: React.FC<Props> = ({
   const items = Array.from({ length: count });
   return (
     <Container className="flex flex-col gap-5 items-center justify-center">
-      <div className="flex font-unbounded text-2xl gap-10">
-        <button>Все ({caseCount.all})</button>
-        <button>Квартиры ({caseCount.apartment})</button>
-        <button>Дома ({caseCount.house})</button>
-        <button>Коммерция ({caseCount.commerce})</button>
-      </div>
       <div
         className={cn(
           "grid sm:grid-cols-2 grid-cols-1 gap-[10px] w-full",
-          className
+          className,
         )}
       >
         {items.map((_, idx) => (

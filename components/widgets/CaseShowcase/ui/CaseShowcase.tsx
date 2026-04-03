@@ -11,6 +11,7 @@ import { Container } from "@/components/shared/ui";
 import { cn, priceToText } from "@/lib/utils";
 import Image from "next/image";
 import { CaseShowcaseSkeleton } from "./CaseShowcaseSkeleton";
+import CaseTypeSelector from "./CaseTypeSelector";
 
 interface Props {
   className?: string;
@@ -37,14 +38,10 @@ export const CaseShowcase: React.FC<Props> = ({
     selectedType === "APARTMENT"
       ? caseCount.apartment
       : selectedType === "HOUSE"
-      ? caseCount.house
-      : selectedType === "COMMERCE"
-      ? caseCount.commerce
-      : caseCount.all;
-
-  useEffect(() => {
-    setPagesVisible(1);
-  }, [selectedType]);
+        ? caseCount.house
+        : selectedType === "COMMERCE"
+          ? caseCount.commerce
+          : caseCount.all;
 
   const {
     data: infiniteData,
@@ -80,10 +77,6 @@ export const CaseShowcase: React.FC<Props> = ({
   const items = pages.slice(0, Math.min(pagesVisible, pages.length)).flat();
   const canLoadMore = items.length < totalForSelected;
 
-  if (isLoading) {
-    return <CaseShowcaseSkeleton caseCount={caseCount} count={4} />;
-  }
-
   if (error) {
     return <div>Error: {error.message}</div>;
   }
@@ -93,132 +86,89 @@ export const CaseShowcase: React.FC<Props> = ({
   }
   return (
     <Container className="flex flex-col gap-5 items-center justify-center">
-      <div
-        className="w-full flex font-unbounded overflow-x-auto md:overflow-x-hidden md:justify-center text-base md:text-2xl gap-10 touch-pan-x whitespace-nowrap"
-        aria-busy={isFetching}
-      >
-        <button
-          onClick={() => {
-            setSelectedType(undefined);
-          }}
-          className={cn(
-            "shrink-0 whitespace-nowrap",
-            selectedType === undefined
-              ? "text-graphite underline"
-              : "text-[#C4C4C4]"
-          )}
-          disabled={isFetching}
-        >
-          Все ({caseCount.all})
-        </button>
-        <button
-          onClick={() => {
-            setSelectedType("APARTMENT");
-          }}
-          className={cn(
-            "shrink-0 whitespace-nowrap",
-            selectedType === "APARTMENT"
-              ? "text-graphite underline"
-              : "text-[#C4C4C4]"
-          )}
-          disabled={isFetching}
-        >
-          Квартиры ({caseCount.apartment})
-        </button>
-        <button
-          onClick={() => {
-            setSelectedType("HOUSE");
-          }}
-          className={cn(
-            "shrink-0 whitespace-nowrap",
-            selectedType === "HOUSE"
-              ? "text-graphite underline"
-              : "text-[#C4C4C4]"
-          )}
-          disabled={isFetching}
-        >
-          Дома ({caseCount.house})
-        </button>
-        <button
-          onClick={() => {
-            setSelectedType("COMMERCE");
-          }}
-          className={cn(
-            "shrink-0 whitespace-nowrap",
-            selectedType === "COMMERCE"
-              ? "text-graphite underline"
-              : "text-[#C4C4C4]"
-          )}
-          disabled={isFetching}
-        >
-          Коммерция ({caseCount.commerce})
-        </button>
-      </div>
-      <div
-        className={cn(
-          className,
-          "grid grid-cols-1 sm:grid-cols-2 gap-[10px] relative"
-        )}
-        aria-busy={isFetching}
-      >
-        {items.map((c: FullCaseType) => (
-          <ShowcaseItem
-            key={c.id}
-            imageSrc={c.previewImage?.url ?? ""}
-            alt={c.title ?? ""}
-            date={c.date}
-            price={priceToText(c.price)}
-            title={c.title}
-            id={c.id}
-          />
-        ))}
-      </div>
-      <nav
-        className="flex items-center gap-4 mt-4"
-        aria-label="Показать ещё"
-        aria-busy={isFetchingNextPage || isFetching}
-      >
-        {canLoadMore && (
-          <button
-            onClick={async () => {
-              await fetchNextPage();
-              setPagesVisible((prev) => prev + 1);
-            }}
-            disabled={!canLoadMore || isFetchingNextPage}
+      <CaseTypeSelector
+        selectedType={selectedType}
+        onSelectType={setSelectedType}
+        caseCount={caseCount}
+        isFetching={isFetching}
+        setPagesVisible={setPagesVisible}
+      />
+      {isLoading ? (
+        <CaseShowcaseSkeleton caseCount={caseCount} count={4} />
+      ) : (
+        <>
+          <div
             className={cn(
-              "px-3 py-1 flex flex-col items-center gap-2",
-              (!canLoadMore || isFetchingNextPage) &&
-                "opacity-50 cursor-not-allowed"
+              className,
+              "grid grid-cols-1 sm:grid-cols-2 gap-2.5 relative",
             )}
+            aria-busy={isFetching}
           >
-            <p className="text-graphite font-extralight font-unbounded text-xl underline">
-              Показать ещё
-            </p>
-            <Image src="/icons/shortArrow.svg" alt="" width={20} height={20} />
-          </button>
-        )}
-        {pagesVisible > 1 && (
-          <button
-            onClick={() => setPagesVisible(1)}
-            disabled={isFetchingNextPage}
-            className={cn(
-              "px-3 py-1 flex flex-col items-center gap-2",
-              isFetchingNextPage && "opacity-50 cursor-not-allowed"
+            {items.map((c: FullCaseType) => (
+              <ShowcaseItem
+                key={c.id}
+                imageSrc={c.previewImage?.url ?? ""}
+                alt={c.title ?? ""}
+                date={c.date}
+                price={priceToText(c.price)}
+                title={c.title}
+                id={c.id}
+              />
+            ))}
+          </div>
+          <nav
+            className="flex items-center gap-4 mt-4"
+            aria-label="Показать ещё"
+            aria-busy={isFetchingNextPage || isFetching}
+          >
+            {canLoadMore && (
+              <button
+                onClick={async () => {
+                  await fetchNextPage();
+                  setPagesVisible((prev) => prev + 1);
+                }}
+                disabled={!canLoadMore || isFetchingNextPage}
+                className={cn(
+                  "px-3 py-1 flex flex-col items-center gap-2",
+                  (!canLoadMore || isFetchingNextPage) &&
+                    "opacity-50 cursor-not-allowed",
+                )}
+              >
+                <p className="text-graphite font-extralight font-unbounded text-xl underline">
+                  Показать ещё
+                </p>
+                <Image
+                  src="/icons/shortArrow.svg"
+                  alt=""
+                  width={20}
+                  height={20}
+                />
+              </button>
             )}
-          >
-            <p className="text-graphite font-extralight font-unbounded text-xl underline">
-              Скрыть
-            </p>
-            <Image
-              src="/icons/shortArrow.svg"
-              alt=""
-              width={20}
-              height={20}
-              className="rotate-180"
-            />
-          </button>
-        )}
-      </nav>
+            {pagesVisible > 1 && (
+              <button
+                onClick={() => setPagesVisible(1)}
+                disabled={isFetchingNextPage}
+                className={cn(
+                  "px-3 py-1 flex flex-col items-center gap-2",
+                  isFetchingNextPage && "opacity-50 cursor-not-allowed",
+                )}
+              >
+                <p className="text-graphite font-extralight font-unbounded text-xl underline">
+                  Скрыть
+                </p>
+                <Image
+                  src="/icons/shortArrow.svg"
+                  alt=""
+                  width={20}
+                  height={20}
+                  className="rotate-180"
+                />
+              </button>
+            )}
+          </nav>
+        </>
+      )}
     </Container>
   );
 };

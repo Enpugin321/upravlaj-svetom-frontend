@@ -53,8 +53,8 @@ export function SingleChoice({
                   type="button"
                   onClick={() => onChange(opt.id)}
                   className={cn(
-                    "w-full text-left rounded-lg hover:shadow-sm transition-all",
-                    isActive && "border border-primary ring-2 ring-ring/50"
+                    "w-full text-left border border-[#C4C4C4] rounded-[6px] p-4 transition-all duration-200 hover:border-graphite/30 hover:shadow-md",
+                    isActive && "border-bronze ring-2 ring-bronze/30 shadow-sm"
                   )}
                 >
                   <div className="flex flex-col gap-3">
@@ -72,7 +72,7 @@ export function SingleChoice({
                         {opt.label}
                       </div>
                       {opt.description ? (
-                        <div className="text-muted-foreground text-xl font-extralight font-unbounded">
+                        <div className="text-sm font-sans text-muted-foreground mt-1">
                           {opt.description}
                         </div>
                       ) : null}
