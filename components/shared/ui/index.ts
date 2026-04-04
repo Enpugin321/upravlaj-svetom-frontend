@@ -15,3 +15,4 @@ export { AnimatedArrow } from "./AnimatedArrow/AnimatedArrow";
 export { VectorIcon } from "./vector-icon";
 export { ShortArrowIcon } from "./short-arrow-icon";
 export { Title } from "./title";
+export { MyRangeSlider } from "./my-range-slider";

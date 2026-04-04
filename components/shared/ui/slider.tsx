@@ -46,11 +46,17 @@ function Slider({
           data-slot="slider-range"
           className={cn(
             "bg-bronze absolute min-w-1.5 data-[orientation=horizontal]:h-full data-[orientation=vertical]:w-full",
-            "after:content-[''] after:absolute after:right-0 after:translate-x-full after:h-full after:w-3 after:bg-bronze",
-            "before:content-[''] before:absolute before:right-0 before:top-1/2 before:-translate-y-1/2 before:h-[85%] before:w-2 before:bg-white/30 before:rounded-full",
+            "after:content-[''] after:absolute after:right-0 after:translate-x-full after:h-full after:w-3 after:bg-bronze after:rounded-r-full",
           )}
         />
       </SliderPrimitive.Track>
+      {Array.from({ length: _values.length }, (_, index) => (
+        <SliderPrimitive.Thumb
+          data-slot="slider-thumb"
+          key={index}
+          className="block shrink-0 rounded-full h-[7vh] w-3 border bg-white transition-[color,box-shadow disabled:pointer-events-none disabled:opacity-50"
+        />
+      ))}
     </SliderPrimitive.Root>
   );
 }

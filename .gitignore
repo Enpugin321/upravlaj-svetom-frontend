@@ -43,3 +43,6 @@ pnpm-debug.log*
 # Misc
 # =========================
 components.json
+
+*storybook.log
+storybook-static

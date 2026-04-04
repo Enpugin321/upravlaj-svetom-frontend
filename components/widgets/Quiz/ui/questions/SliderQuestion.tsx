@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import type { QuestionRendererProps, SliderStep } from "../../types";
-import { Slider } from "@/components/shared/ui";
+import { MyRangeSlider } from "@/components/shared/ui/my-range-slider";
 
 function toSliderArray(step: SliderStep, value: unknown): number[] {
   if (step.range) {
@@ -46,13 +46,20 @@ export function SliderQuestion({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step.id]);
 
-  function handleChange(next: number[]) {
-    setVals(next);
-    if (step.range) {
-      onChange([next[0], next[1]] as [number, number]);
-    } else {
-      onChange(next[0]);
-    }
+  function handleSingleChange(v: number) {
+    setVals([v]);
+    onChange(v);
+  }
+
+  function handleRangeChange(index: 0 | 1) {
+    return (v: number) => {
+      setVals((prev) => {
+        const next = [prev[0], prev[1]] as [number, number];
+        next[index] = v;
+        onChange([next[0], next[1]]);
+        return next;
+      });
+    };
   }
 
   const display = React.useMemo(() => {
@@ -72,14 +79,37 @@ export function SliderQuestion({
         </span>
       </div>
       <div className="space-y-2">
-        <Slider
-          min={step.min}
-          max={step.max}
-          defaultValue={vals}
-          value={vals}
-          onValueChange={handleChange}
-          className="w-full"
-        />
+        {step.range ? (
+          <div className="space-y-2">
+            <MyRangeSlider
+              min={step.min}
+              max={step.max}
+              setOutsideValue={
+                handleRangeChange(0) as React.Dispatch<
+                  React.SetStateAction<number>
+                >
+              }
+            />
+            <MyRangeSlider
+              min={step.min}
+              max={step.max}
+              setOutsideValue={
+                handleRangeChange(1) as React.Dispatch<
+                  React.SetStateAction<number>
+                >
+              }
+            />
+          </div>
+        ) : (
+          <MyRangeSlider
+            min={step.min}
+            max={step.max}
+            setOutsideValue={
+              handleSingleChange as React.Dispatch<React.SetStateAction<number>>
+            }
+            rangeColor="#be8c55"
+          />
+        )}
         <div className="flex justify-between">
           <span className="text-xs text-muted-foreground tabular-nums">
             {step.min}
